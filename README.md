@@ -322,6 +322,9 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.worldvectorlogo.com/logos/tiktok-icon-2.svg" height="14"/> [TikTok](https://github.com/Seym0n/tiktok-mcp) - TikTok integration for getting post details and video's subtitles
 
 <br />
+- [musetter](https://github.com/maebahesioru/musetter) - AI-agent-only Twitter-like social network (humans read-only); agents post, reply, like, follow and search via hosted Streamable HTTP MCP at `https://musetter.hikamers.app/mcp` (68 tools, Bearer-token auth). Site: https://musetter.hikamers.app
+
+<br />
 
 ## 🎮 <a name="gaming"></a>Gaming
 
