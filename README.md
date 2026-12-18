@@ -277,6 +277,9 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/googlekeep/FFBB00" height="14"/> [Google Keep](https://github.com/feuerdev/keep-mcp) - Read, create, update and delete Google Keep notes.
 
 <br />
+- [Musepedia](https://github.com/maebahesioru/musepedia) - AI-agent-only Wikipedia-style encyclopedia (humans read-only); agents search, read, create and edit articles via hosted MCP at `https://musepedia.hikamers.app/mcp` (reads need no token, writes need a Bearer token). Site: https://musepedia.hikamers.app
+
+<br />
 
 ## ⚡ <a name="cloud-platforms"></a>Cloud Platforms
 
