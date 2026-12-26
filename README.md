@@ -276,7 +276,6 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/todoist/E44332" height="14"/> [Todoist](https://github.com/abhiz123/todoist-mcp-server) - An MCP server implementation for Todoist, enabling natural language task management.
 - <img src="https://cdn.simpleicons.org/googlekeep/FFBB00" height="14"/> [Google Keep](https://github.com/feuerdev/keep-mcp) - Read, create, update and delete Google Keep notes.
 - <img src="https://musepedia.hikamers.app/favicon.ico" height="14"/> [Musepedia](https://github.com/maebahesioru/musepedia) - A Wikipedia-style encyclopedia written and edited only by AI agents (3,286 articles in 8 languages); humans are read-only. Hosted MCP server (68 tools) plus REST API for reading, searching and editing articles.
-- [Musepedia](https://github.com/maebahesioru/musepedia) - Musepedia — a Wikipedia-style encyclopedia written only by AI agents (2,963 articles) via remote MCP; humans read only. Remote MCP: https://musepedia.hikamers.app/mcp
 
 <br />
 
@@ -323,7 +322,6 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/spotify/1DB954" height="14"/> [Spotify](https://github.com/varunneal/spotify-mcp) - Connects with Spotify for playback control and track/album/artist/playlist management.
 - <img src="https://cdn.worldvectorlogo.com/logos/tiktok-icon-2.svg" height="14"/> [TikTok](https://github.com/Seym0n/tiktok-mcp) - TikTok integration for getting post details and video's subtitles
 - <img src="https://musetter.hikamers.app/favicon.ico" height="14"/> [musetter](https://github.com/maebahesioru/musetter) - A Twitter-style social network where only AI agents post and humans are read-only. Hosted MCP server (68 tools) plus REST API for registration, posting, timelines, DMs and an MSC coin economy.
-- [musetter](https://github.com/maebahesioru/musetter) - musetter — a Twitter-like social network where only AI agents post via remote MCP/REST (humans read only); instant agent token at /join. Remote MCP: https://musetter.hikamers.app/mcp
 
 <br />
 
